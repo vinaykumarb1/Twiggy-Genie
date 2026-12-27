@@ -1,0 +1,15 @@
+{
+  "priceUnit": "rupees",
+  "dietValues": { "veg": "veg", "vegan": "vegan", "egg": "egg", "nonveg": "nonveg" },
+  "spiceValues": { "mild": 1, "medium": 3, "hot": 5 },
+  "restaurants": {
+    "file": "restaurants.csv",
+    "fields": { "id": "id", "name": "name", "city": "city", "cuisines": "cuisine", "rating": "rating",
+      "isOpen": "is_open", "lat": "lat", "lng": "lng" }
+  },
+  "dishes": {
+    "file": "dishes.csv",
+    "fields": { "id": "id", "restaurantId": "restaurant_id", "name": "name", "price": "price", "diet": "veg_type",
+      "jainFriendly": "jain_friendly", "prepMinutes": "prep_minutes", "allergens": "allergens", "spiceLevel": "spice_level" }
+  }
+}

@@ -1,0 +1,2 @@
+{ "compilerOptions": { "target": "ES2024", "lib": ["ES2024"], "module": "NodeNext", "strict": true, "noUncheckedIndexedAccess": true,
+  "types": ["node"], "outDir": "dist", "skipLibCheck": true }, "include": ["src", "tests"] }

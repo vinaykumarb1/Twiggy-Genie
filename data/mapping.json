@@ -1,0 +1,31 @@
+{
+  "priceUnit": "rupees",
+  "dietValues": { "veg": "veg", "egg": "egg", "nonveg": "nonveg" },
+  "restaurants": {
+    "file": "challenge-dataset/twiggy_genie_v1/restaurants.csv",
+    "fields": {
+      "id": "id",
+      "name": "name",
+      "city": "city",
+      "cuisines": "cuisine",
+      "rating": "rating",
+      "isOpen": "is_open",
+      "lat": "lat",
+      "lng": "lng"
+    }
+  },
+  "dishes": {
+    "file": "challenge-dataset/twiggy_genie_v1/dishes.csv",
+    "fields": {
+      "id": "id",
+      "restaurantId": "restaurant_id",
+      "name": "name",
+      "price": "price",
+      "diet": "veg_type",
+      "jainFriendly": "jain_friendly",
+      "prepMinutes": "prep_minutes",
+      "allergens": "allergens",
+      "spiceLevel": "spice_level"
+    }
+  }
+}
